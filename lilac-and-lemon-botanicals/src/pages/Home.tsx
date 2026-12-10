@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import InTheBox from '../components/InTheBox';
 import './home-feed.css';
 
 type FeedItem = {
@@ -84,6 +85,8 @@ export default function Home() {
         <h1>Today in beauty</h1>
         <p>Fresh headlines from around the beauty world. Pick what you want to see.</p>
       </header>
+
+      <InTheBox showShopLink />
 
       <div className="feed-chips" role="group" aria-label="Choose topics">
         <button
