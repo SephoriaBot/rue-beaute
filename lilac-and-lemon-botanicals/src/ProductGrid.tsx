@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useCart } from './CartContext';
 import { backgroundImages, bottleImages, labelImages } from './productImages';
+import InTheBox from './components/InTheBox';
 import './product-labels.css';
 
 type Product = {
@@ -198,6 +199,8 @@ export default function ProductGrid() {
             );
           })}
 
+          <InTheBox />
+
         </div>
       </section>
 
@@ -275,6 +278,8 @@ export default function ProductGrid() {
                   ${selectedProduct.price.toFixed(2)}
                 </span>
               </div>
+
+              <InTheBox compact />
 
               {selectedProduct.status === 'soon' ? (
                 <div className="product-modal-coming-soon">
