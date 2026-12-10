@@ -17,9 +17,9 @@ const GOODIES: Goodie[] = [
   },
   {
     key: 'stickers',
-    title: 'A sticker sheet',
-    text: 'Tiny illustrated stickers to match the charms.',
-    image: '/goodies/stickers.png',
+    title: 'A sheet of temporary tattoos',
+    text: 'Tiny illustrated temporary tattoos to match the charms.',
+    image: '/goodies/tattoos.png',
   },
   {
     key: 'recipe',
