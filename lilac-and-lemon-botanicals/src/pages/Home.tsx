@@ -86,7 +86,7 @@ export default function Home() {
         <p>Fresh headlines from around the beauty world. Pick what you want to see.</p>
       </header>
 
-      <InTheBox showShopLink />
+    
 
       <div className="feed-chips" role="group" aria-label="Choose topics">
         <button
