@@ -1,0 +1,146 @@
+/* "In every box" goodies section and compact line */
+
+.itb {
+  margin: 0 auto;
+  max-width: 1000px;
+  padding: 8px 18px 32px;
+}
+
+.itb-head {
+  text-align: center;
+}
+
+.itb-eyebrow {
+  color: var(--gold);
+  display: inline-block;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.itb-head h2 {
+  color: var(--brown);
+  font-family: Georgia, serif;
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
+  font-weight: 400;
+  margin: 0 0 6px;
+}
+
+.itb-head p {
+  color: var(--brown-soft);
+  margin: 0 auto;
+  max-width: 420px;
+}
+
+.itb-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, 1fr);
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+}
+
+@media (min-width: 720px) {
+  .itb-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.itb-card {
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: 16px 14px 18px;
+  text-align: center;
+}
+
+.itb-art {
+  align-items: center;
+  background: radial-gradient(circle at 50% 40%, var(--pink-soft), var(--rose-soft));
+  border: 1px solid var(--gold-soft);
+  border-radius: 50%;
+  display: flex;
+  height: 92px;
+  justify-content: center;
+  margin: 0 auto 12px;
+  overflow: hidden;
+  width: 92px;
+}
+
+.itb-art img {
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.itb-card h3 {
+  color: var(--brown);
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0 0 6px;
+}
+
+.itb-card p {
+  color: var(--brown-soft);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.itb-cta {
+  margin-top: 22px;
+  text-align: center;
+}
+
+.itb-link {
+  background: var(--rose);
+  border-radius: 999px;
+  color: var(--on-dark);
+  display: inline-block;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 11px 26px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.itb-link:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+/* Compact line used inside the product modal */
+.itb-compact {
+  background: var(--rose-soft);
+  border-radius: var(--radius-sm);
+  color: var(--brown-soft);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin: 14px 0 0;
+  padding: 10px 14px;
+}
+
+.itb-compact-label {
+  color: var(--gold);
+  display: block;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+}
+
+/* Full section placed under the product groups */
+.products .itb {
+  margin-top: 36px;
+  padding-left: 0;
+  padding-right: 0;
+}
