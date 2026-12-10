@@ -47,7 +47,7 @@ export default function InTheBox({ compact = false, showShopLink = false }: Prop
     return (
       <p className="itb-compact">
         <span className="itb-compact-label">In every box</span>
-        A random collectible charm, a sticker sheet, a French recipe card, and a gold spoon.
+        A random collectible charm, a sheet of temporary tattoos, a French recipe card, and a gold spoon.
       </p>
     );
   }
