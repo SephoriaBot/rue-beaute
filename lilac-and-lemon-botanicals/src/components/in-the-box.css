@@ -40,13 +40,27 @@
   gap: 14px;
   grid-template-columns: repeat(2, 1fr);
   list-style: none;
-  margin: 22px 0 0;
+  margin: 22px auto 0;
+  max-width: 720px;
   padding: 0;
 }
 
-@media (min-width: 720px) {
+/* On small screens the odd last card sits centered on its own row */
+.itb-grid .itb-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 7px);
+}
+
+@media (min-width: 560px) {
   .itb-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .itb-grid .itb-card:last-child:nth-child(odd) {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
   }
 }
 
@@ -63,13 +77,14 @@
   align-items: center;
   background: radial-gradient(circle at 50% 40%, var(--pink-soft), var(--rose-soft));
   border: 1px solid var(--gold-soft);
-  border-radius: 50%;
+  border-radius: var(--radius-sm);
   display: flex;
-  height: 92px;
+  height: 130px;
   justify-content: center;
-  margin: 0 auto 12px;
+  margin: 0 0 12px;
   overflow: hidden;
-  width: 92px;
+  padding: 12px;
+  width: 100%;
 }
 
 .itb-art img {

@@ -16,22 +16,16 @@ const GOODIES: Goodie[] = [
     image: '/goodies/charm.png',
   },
   {
-    key: 'stickers',
-    title: 'A sheet of temporary tattoos',
-    text: 'Tiny illustrated temporary tattoos to match the charms.',
-    image: '/goodies/tattoos.png',
-  },
-  {
-    key: 'recipe',
-    title: 'A French recipe card',
-    text: 'A different little recipe in every box, collect them all.',
-    image: '/goodies/recipe-card.png',
-  },
-  {
     key: 'spoon',
     title: 'A gold spoon',
-    text: 'A decorative spoon for scooping, with Rue’s paw print on every lid.',
+    text: 'A decorative spoon for scooping from the jar.',
     image: '/goodies/spoon.png',
+  },
+  {
+    key: 'paw',
+    title: 'Rue’s paw print',
+    text: 'Rue’s signature paw print, in gold on every lid.',
+    image: '/goodies/paw-print.png',
   },
 ];
 
@@ -47,7 +41,7 @@ export default function InTheBox({ compact = false, showShopLink = false }: Prop
     return (
       <p className="itb-compact">
         <span className="itb-compact-label">In every box</span>
-        A random collectible charm, a sheet of temporary tattoos, a French recipe card, and a gold spoon.
+        A random collectible charm, a gold spoon, and Rue’s paw print on every lid.
       </p>
     );
   }
